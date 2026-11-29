@@ -79,7 +79,7 @@
 | **Task 3.23** | Advanced. Сети | ✅ Completed  | 11/27/2026 |
 | **Task 3.24** | Advanced. Dind | ✅ Completed  | 11/27/2026 |
 | **Task 3.25** | Compose. Знакомство с Docker compose | ✅ Completed  | 11/29/2026 |
-| **Task 3.26** | Compose. Запуск зависимого сервиса | ⏳ Pending | — |
+| **Task 3.26** | Compose. Запуск зависимого сервиса | ✅ Completed  | 11/30/2026 |
 | **Task 3.27** | Compose. Опции compose-файла | ⏳ Pending | — |
 | **Task 3.28** | Compose. Запуск compose со сборкой образа | ⏳ Pending | — |
 | **Task 3.29** | Compose. Хранение логов в EFK | ⏳ Pending | — |
