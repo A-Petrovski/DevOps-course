@@ -83,7 +83,7 @@
 | **Task 3.27** | Compose. Опции compose-файла | ✅ Completed  | 11/30/2026 |
 | **Task 3.28** | Compose. Запуск compose со сборкой образа | ✅ Completed  | 11/30/2026 |
 | **Task 3.29** | Compose. Хранение логов в EFK | ✅ Completed  | 11/30/2026 |
-| **Task 3.30** | Server. Insecure registry | ⏳ Pending | — |
+| **Task 3.30** | Server. Insecure registry | ✅ Completed  | 11/30/2026 |
 | **Task 3.31** | Server. IPv6 | ⏳ Pending | — |
 
 ---
