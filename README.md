@@ -8,8 +8,8 @@
 | Задание | Тема | Статус теории | Дата | Статус теста | Дата |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | **Section 1.** | [ Linux](#section-1-linux) | ✅ *Completed* | 11/14/2026 |⏳*Ожидает выполнения теста*| — |
-| **Section 2.** | [ Git](#section-2-git) | ☑️ *Partially Completed* | 11/17/2026 | ⏳*Ожидает выполнения теста*| — |
-| **Section 3.** | [ Docker](#section-3-docker) | ✅ *Completed* | 11/30/2026 | ⏳*Ожидает выполнения теста*| — |
+| **Section 2.** | [ Git](#section-2-git) | ☑️ *Partially Completed* | 11/17/2026 | ☑️ *Partially Completed* | 11/30/2026 |
+| **Section 3.** | [ Docker](#section-3-docker) | ✅ *Completed* | 11/30/2026 | ☑️ *Partially Completed*| 12/09/2026 |
 | **Section 4.** | [ Ansible](#section-4-ansible) | 🔄 *В процессе* | — | ⏳*Ожидает выполнения теста*| — |
 | **Section 5.** | [ Kubernetes (K8s)](#section-5-kubernetes-k8s) | ⏳ *Ожидает* | — | — | — |
 | **Section 6.** | [ Databases](#section-6-databases) | ⏳ *Ожидает* | — | — | — |
