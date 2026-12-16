@@ -85,14 +85,25 @@
 | **Task 3.29** | Compose. Хранение логов в EFK | ✅ Completed  | 11/30/2026 |
 | **Task 3.30** | Server. Insecure registry | ✅ Completed  | 11/30/2026 |
 | **Task 3.31** | Server. IPv6 | ✅ Completed  | 11/30/2026 |
+| **Повторение** | Повторение всех разделов | ✅ Completed  | 12/09/2026 |
 
 ---
 
 ## Section 4. Ansible
 
 | Задание | Тема | Статус | Дата завершения |
-| :--- | :--- | :---: | :---: |
-| **Task 4.1** | *Будет добавлено по мере прохождения* | ⏳ Pending | — |
+| :--- | :--- | :--- | :--- |
+| **Task 4.1** | Фундамент инфраструктуры (Setup & Inventory) | ✅ Completed | 12/16/2026 |
+| **Task 4.2** | Разведка и Быстрые исправления (Ad-Hoc Commands) | ⏳ In Progress | - |
+| **Task 4.3** | Декларативное управление конфигурацией (Playbooks) | ⏳ Pending | - |
+| **Task 4.4** | Абстракция данных (Variables, Loops, Facts & Magic Variables) | ⏳ Pending | - |
+| **Task 4.5** | Динамическая конфигурация и Оркестрация (Templates & Advanced Logic) | ⏳ Pending | - |
+| **Task 4.6** | Структурирование и Переиспользование (Roles & Galaxy) | ⏳ Pending | - |
+| **Task 4.7** | Управление секретами и Оптимизация (Vault & Tuning) | ⏳ Pending | - |
+| **Task 4.8** | Стратегии Деплоя и Обработка Ошибок (Rolling Updates & Rescue) | ⏳ Pending | - |
+| **Task 4.9** | Культура кода и Отладка (Linting, Check Mode & Debug) | ⏳ Pending | - |
+| **Task 4.10** | Итоговый экзамен (Capstone Project: Chimera) | ⏳ Pending | - |
+
 
 ---
 
