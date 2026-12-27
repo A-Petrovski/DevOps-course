@@ -97,7 +97,7 @@
 | **Task 4.2** | Разведка и Быстрые исправления (Ad-Hoc Commands) | ✅ Completed | 12/16/2026 |
 | **Task 4.3** | Декларативное управление конфигурацией (Playbooks) | ✅ Completed | 12/20/2026 |
 | **Task 4.4** | Абстракция данных (Variables, Loops, Facts & Magic Variables) | ✅ Completed | 12/25/2026 |
-| **Task 4.5** | Динамическая конфигурация и Оркестрация (Templates & Advanced Logic) | ⏳ Pending | - |
+| **Task 4.5** | Динамическая конфигурация и Оркестрация (Templates & Advanced Logic) | ✅ Completed | 12/27/2026 |
 | **Task 4.6** | Структурирование и Переиспользование (Roles & Galaxy) | ⏳ Pending | - |
 | **Task 4.7** | Управление секретами и Оптимизация (Vault & Tuning) | ⏳ Pending | - |
 | **Task 4.8** | Стратегии Деплоя и Обработка Ошибок (Rolling Updates & Rescue) | ⏳ Pending | - |
