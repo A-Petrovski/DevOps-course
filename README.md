@@ -99,7 +99,7 @@
 | **Task 4.4** | Абстракция данных (Variables, Loops, Facts & Magic Variables) | ✅ Completed | 12/25/2026 |
 | **Task 4.5** | Динамическая конфигурация и Оркестрация (Templates & Advanced Logic) | ✅ Completed | 12/27/2026 |
 | **Task 4.6** | Структурирование и Переиспользование (Roles & Galaxy) | ✅ Completed | 12/28/2026 |
-| **Task 4.7** | Управление секретами и Оптимизация (Vault & Tuning) | ⏳ Pending | - |
+| **Task 4.7** | Управление секретами и Оптимизация (Vault & Tuning) | ✅ Completed | 12/29/2026 |
 | **Task 4.8** | Стратегии Деплоя и Обработка Ошибок (Rolling Updates & Rescue) | ⏳ Pending | - |
 | **Task 4.9** | Культура кода и Отладка (Linting, Check Mode & Debug) | ⏳ Pending | - |
 | **Task 4.10** | Итоговый экзамен (Capstone Project: Chimera) | ⏳ Pending | - |
